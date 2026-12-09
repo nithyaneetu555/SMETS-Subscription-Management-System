@@ -1,0 +1,14 @@
+*.class
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+.settings/
+.project
+.classpath
+
+target/
+build/
+
+.env
